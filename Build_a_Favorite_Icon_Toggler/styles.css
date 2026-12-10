@@ -1,0 +1,29 @@
+.item-list {
+  list-style: none;
+  padding: 0;
+}
+
+.item-list li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.favorite-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.favorite-icon:hover {
+  transform: scale(1.1);
+}
+
+.filled {
+  color: #e63946;
+}
