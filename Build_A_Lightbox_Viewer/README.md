@@ -4,13 +4,7 @@ A lightweight, responsive image gallery with a full-screen lightbox modal built 
 
 Features
 
-Thumbnail Grid: Displays gallery thumbnails with smooth CSS :hover zoom transitions (transform: scale()).
 
-Dynamic Full-Size Preview: Clicking any thumbnail swaps its -thumbnail filename suffix to load and display the full-resolution image inside the modal.
-
-Full-Screen Overlay: Uses a position: fixed backdrop with semi-transparent rgba() styling and Flexbox centering.
-
-Easy Dismissal: Clicking the close button (×) or anywhere on the overlay hides the lightbox (display: none).
 
 Project Structure
 
